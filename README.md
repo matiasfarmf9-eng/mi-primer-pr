@@ -2,7 +2,7 @@
 
 Bienvenido a mi primer repositorio en GitHub!
 
-## Descripcion
+## Descripción
 
 Este proyecto es un ejemplo para aprender a usar Git y GitHub.
 
